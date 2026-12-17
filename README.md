@@ -32,6 +32,20 @@ installers, release notes and upgrade documentation. Idexal is closed-source
 commercial software: the source code is proprietary and is not published here or
 elsewhere.
 
+## Public repository scope
+
+This is Idexal's public release and documentation repository. It publishes
+installers, terminal downloads, release notes, download guidance, update and
+upgrade documentation, support information, and security reporting guidance.
+It does **not** publish Idexal source code. Development repositories remain
+private.
+
+- [Documentation index](docs/README.md)
+- [Downloads](docs/DOWNLOADS.md)
+- [Updates and upgrades](docs/UPDATES.md)
+- [Repository policy](docs/REPOSITORY_POLICY.md)
+- [All releases](https://github.com/idexal/idexal/releases)
+
 ## Why teams choose Idexal
 
 | | |
