@@ -33,6 +33,20 @@ contient les installateurs, les notes de version et la documentation de mise à
 jour. Idexal est un logiciel commercial fermé : le code source est propriétaire
 et n'est publié ici ni ailleurs.
 
+## Portée de ce dépôt public
+
+Ce dépôt public contient les versions et la documentation d'Idexal :
+installateurs, téléchargements du terminal, notes de version, guides de
+téléchargement, documentation de mise à jour, assistance et signalement de
+sécurité. Il ne publie pas le code source d'Idexal ; les dépôts de
+développement restent privés.
+
+- [Index de la documentation](docs/README.md)
+- [Téléchargements](docs/DOWNLOADS.md)
+- [Mises à jour](docs/UPDATES.md)
+- [Politique du dépôt](docs/REPOSITORY_POLICY.md)
+- [Toutes les versions](https://github.com/idexal/idexal/releases)
+
 ## Pourquoi les équipes choisissent Idexal
 
 | | |
